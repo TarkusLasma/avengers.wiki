@@ -8,4 +8,4 @@ npm install
 o
 yarn install
 
-3. Ejectutar npm install
+3. Ejectutar '''npm start'''
